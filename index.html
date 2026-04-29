@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container header-inner">
+
+      <div class="header-left">
+        <a href="/" class="logo" data-route="home">Store</a>
+        <nav>
+          <ul class="nav-list">
+            <li><a href="/"        class="nav-btn" data-route="home">Головна</a></li>
+            <li><a href="/about"   class="nav-btn" data-route="about">Про нас</a></li>
+            <li><a href="/reviews" class="nav-btn" data-route="reviews">Відгуки</a></li>
+            <li><a href="/contact" class="nav-btn" data-route="contact">Контакти</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="header-right">
+        <form class="search-form" id="searchForm">
+          <input type="search" placeholder="Пошук товарів..." class="search-input" id="searchInput" />
+          <button type="submit" class="search-btn">🔍</button>
+        </form>
+        <a href="#" class="profile-btn" aria-label="Профіль">👤</a>
+        <a href="#" class="cart-btn" aria-label="Кошик">
+          🛒 <span class="cart-count" id="cartCount">0</span>
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <div class="search-banner" id="searchBanner" hidden>
+    <div class="container">
+      <span id="searchBannerText"></span>
+      <button class="search-clear-btn" id="searchClearBtn">✕ Очистити</button>
+    </div>
+  </div>
+
+  <main>
+
+    <div id="pageHome">
+
+      <section class="hero">
+        <div class="hero-content">
+          <p class="hero-label">Новинки сезону</p>
+          <h1 class="hero-title">Найкращі товари за найкращими цінами</h1>
+          <p class="hero-sub">Смартфони, одяг, аксесуари — доставка по всій Україні</p>
+          <a href="#products" class="btn btn-hero">Переглянути товари →</a>
+        </div>
+      </section>
+
+      <section class="categories" id="categories">
+        <div class="container">
+          <h2 class="section-title">Популярні категорії</h2>
+          <ul class="categories-grid">
+            <li class="category-card"><a href="#" class="cat-link" data-category="Одяг"><div class="cat-img">👕</div><span>Одяг</span></a></li>
+            <li class="category-card"><a href="#" class="cat-link" data-category="Електроніка"><div class="cat-img">💻</div><span>Електроніка</span></a></li>
+            <li class="category-card"><a href="#" class="cat-link" data-category="Спорт"><div class="cat-img">⚽</div><span>Спорт</span></a></li>
+            <li class="category-card"><a href="#" class="cat-link" data-category="Дім та сад"><div class="cat-img">🪴</div><span>Дім та сад</span></a></li>
+            <li class="category-card"><a href="#" class="cat-link" data-category="Книги"><div class="cat-img">📚</div><span>Книги</span></a></li>
+            <li class="category-card"><a href="#" class="cat-link" data-category="Іграшки"><div class="cat-img">🧸</div><span>Іграшки</span></a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="products" id="products">
+        <div class="container">
+          <h2 class="section-title">Рекомендовані товари</h2>
+          <ul class="products-grid" id="productsGrid">
+
+            <li class="product-card" data-category="Електроніка">
+              <a href="#" class="product-img-wrap"><div class="product-img">📱</div></a>
+              <div class="product-info">
+                <h3 class="product-name">Смартфон Galaxy A55</h3>
+                <p class="product-price">12 999 ₴</p>
+                <button class="btn btn-card add-to-cart-btn" data-name="Смартфон Galaxy A55" data-price="12999">До кошика</button>
+              </div>
+            </li>
+
+            <li class="product-card" data-category="Електроніка">
+              <a href="#" class="product-img-wrap"><div class="product-img">💻</div></a>
+              <div class="product-info">
+                <h3 class="product-name">Ноутбук Acer Swift</h3>
+                <p class="product-price">28 500 ₴</p>
+                <button class="btn btn-card add-to-cart-btn" data-name="Ноутбук Acer Swift" data-price="28500">До кошика</button>
+              </div>
+            </li>
+
+            <li class="product-card" data-category="Одяг">
+              <a href="#" class="product-img-wrap"><div class="product-img">👕</div></a>
+              <div class="product-info">
+                <h3 class="product-name">Футболка чорна</h3>
+                <p class="product-price">599 ₴</p>
+                <button class="btn btn-card add-to-cart-btn" data-name="Футболка чорна" data-price="599">До кошика</button>
+              </div>
+            </li>
+
+            <li class="product-card" data-category="Іграшки">
+              <a href="#" class="product-img-wrap"><div class="product-img">🧸</div></a>
+              <div class="product-info">
+                <h3 class="product-name">Іграшка 'Ведмедик'</h3>
+                <p class="product-price">850 ₴</p>
+                <button class="btn btn-card add-to-cart-btn" data-name="Іграшка 'Ведмедик'" data-price="850">До кошика</button>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+      </section>
+
+    </div>
+
+    <div id="pageAbout" hidden>
+
+      <section class="hero hero--dark">
+        <div class="hero-content">
+          <p class="hero-label">Хто ми</p>
+          <h1 class="hero-title">Про наш магазин</h1>
+          <p class="hero-sub">Ми — команда, яка вірить у якісні товари та чесний сервіс</p>
+        </div>
+      </section>
+
+      <section class="about-section">
+        <div class="container about-grid">
+
+          <div class="about-card">
+            <div class="about-icon">🏪</div>
+            <h3>Наша місія</h3>
+            <p>Надавати доступ до найкращих товарів за чесними цінами. Кожен покупець заслуговує на якісний сервіс.</p>
+          </div>
+
+          <div class="about-card">
+            <div class="about-icon">🚚</div>
+            <h3>Доставка</h3>
+            <p>Доставляємо по всій Україні протягом 1–3 робочих днів. Безкоштовна доставка від 1 000 ₴.</p>
+          </div>
+
+          <div class="about-card">
+            <div class="about-icon">🔒</div>
+            <h3>Гарантія</h3>
+            <p>14 днів на повернення без зайвих запитань. Гарантуємо якість усіх товарів у нашому магазині.</p>
+          </div>
+
+          <div class="about-card">
+            <div class="about-icon">💬</div>
+            <h3>Підтримка</h3>
+            <p>Наша команда доступна 7 днів на тиждень. Відповідаємо протягом кількох годин на будь-які питання.</p>
+          </div>
+
+        </div>
+
+        <div class="container about-cta">
+          <p>Маєте питання?</p>
+          <a href="/contact" class="btn btn-hero" data-route="contact">Зв'язатися з нами →</a>
+        </div>
+      </section>
+
+    </div>
+
+    <div id="pageContact" hidden>
+
+      <section class="contact contact--page">
+        <div class="container">
+          <h2 class="section-title">Зв'язатися з нами</h2>
+          <div class="contact-wrap">
+
+            <form class="contact-form" id="contactForm" novalidate>
+
+              <div class="form-group">
+                <label for="nameInput" class="form-label">Ім'я <span class="req">*</span></label>
+                <input type="text" id="nameInput" class="form-input" placeholder="Введіть ваше ім'я" autocomplete="name" data-field="name" />
+                <span class="form-error" id="nameError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="emailInput" class="form-label">Email <span class="req">*</span></label>
+                <input type="email" id="emailInput" class="form-input" placeholder="example@email.com" autocomplete="email" data-field="email" />
+                <span class="form-error" id="emailError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="messageInput" class="form-label">Повідомлення <span class="req">*</span></label>
+                <textarea id="messageInput" class="form-input form-textarea" placeholder="Ваше повідомлення..." rows="4" data-field="message"></textarea>
+                <span class="form-hint" id="charCount">0 / 500 символів</span>
+                <span class="form-error" id="messageError"></span>
+              </div>
+
+              <button type="submit" class="btn btn-submit" id="submitBtn">Надіслати повідомлення</button>
+
+            </form>
+
+            <div class="form-success" id="formSuccess" hidden>
+              <div class="success-icon">✓</div>
+              <h3 class="success-title">Дякуємо!</h3>
+              <p class="success-text">Ваше повідомлення успішно надіслано. Ми зв'яжемося з вами найближчим часом.</p>
+              <button class="btn btn-hero" id="resetFormBtn">Надіслати ще одне</button>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <div id="pageReviews" hidden>
+
+      <section class="hero hero--dark">
+        <div class="hero-content">
+          <h1 class="hero-title">Відгуки покупців</h1>
+        </div>
+      </section>
+
+      <section class="reviews-section">
+        <div class="container">
+
+          <div class="reviews-controls">
+            <button class="btn btn-hero" id="loadReviewsBtn">Завантажити відгуки</button>
+            <select class="reviews-select" id="reviewsLimit">
+              <option value="5">5 відгуків</option>
+              <option value="10" selected>10 відгуків</option>
+              <option value="20">20 відгуків</option>
+            </select>
+          </div>
+
+          <div class="reviews-loading" id="reviewsLoading" hidden>
+            <div class="reviews-spinner"></div>
+            <p>Завантаження відгуків...</p>
+          </div>
+
+          <div class="reviews-error" id="reviewsError" hidden>
+            <span class="reviews-error-icon">⚠️</span>
+            <p id="reviewsErrorText">Щось пішло не так. Перевірте інтернет і спробуйте ще раз.</p>
+            <button class="btn btn-hero" id="retryBtn">Спробувати ще раз</button>
+          </div>
+
+          <ul class="reviews-grid" id="reviewsGrid"></ul>
+
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <div class="toast" id="cartToast" hidden></div>
+  <footer>
+    <div class="container footer-inner">
+      <a href="/" class="logo footer-logo" data-route="home">Store</a>
+      <nav>
+        <ul class="footer-links">
+          <li><a href="/"        data-route="home">Головна</a></li>
+          <li><a href="/about"   data-route="about">Про нас</a></li>
+          <li><a href="/reviews" data-route="reviews">Відгуки</a></li>
+          <li><a href="/contact" data-route="contact">Контакти</a></li>
+          <li><a href="#">Доставка</a></li>
+          <li><a href="#">Повернення</a></li>
+        </ul>
+      </nav>
+      <div class="social-links">
+        <a href="#" class="social-btn">f</a>
+        <a href="#" class="social-btn">in</a>
+        <a href="#" class="social-btn">✈</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+
+</body>
+</html>
